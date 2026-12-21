@@ -1,0 +1,245 @@
+
+/* BODY */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5eee6;
+    margin: 0;
+    padding: 25px;
+}
+
+
+/* MAIN CONTAINER */
+
+.container {
+    width: 85%;
+    margin: auto;
+    background-color: #fffaf5;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+
+/* MAIN HEADING */
+
+.main-heading {
+    text-align: center;
+    color: #663b2b;
+    font-size: 30px;
+}
+
+
+/* SUB HEADING */
+
+.sub-heading {
+    text-align: center;
+    color: #98705c;
+    font-size: 16px;
+}
+
+
+/* SECTION HEADINGS */
+
+.section-heading {
+    color: #75452f;
+    margin-top: 30px;
+    border-bottom: 2px solid #d9b8a0;
+    padding-bottom: 8px;
+}
+
+
+/* INPUT BOX */
+
+.input-box {
+    padding: 11px;
+    margin: 6px;
+    border: 1px solid #c9a58e;
+    border-radius: 6px;
+    font-size: 14px;
+    background-color: #fffdfb;
+}
+
+
+/* INPUT FOCUS */
+
+.input-box:focus {
+    outline: 2px solid #b66b4e;
+}
+
+
+/* ADD BUTTON */
+
+.add-btn {
+    background-color: #a0523c;
+    color: white;
+    padding: 11px 18px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+
+/* BUTTON HOVER */
+
+.add-btn:hover {
+    background-color: #783b2b;
+}
+
+
+/* SUMMARY BOX */
+
+.summary-box {
+    display: flex;
+    gap: 20px;
+    margin-top: 15px;
+}
+
+
+/* SUMMARY CARD */
+
+.summary-card {
+    background-color: #ead8c8;
+    padding: 15px;
+    flex: 1;
+    text-align: center;
+    border-radius: 8px;
+    color: #663b2b;
+}
+
+
+/* SUMMARY CARD HEADING */
+
+.summary-card h3 {
+    font-size: 16px;
+}
+
+
+/* SUMMARY CARD VALUES */
+
+.summary-card p {
+    font-size: 24px;
+    font-weight: bold;
+    color: #9b4934;
+}
+
+
+/* STUDENT TABLE */
+
+.student-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    background-color: #fffdfb;
+}
+
+
+/* TABLE CELLS */
+
+.student-table th,
+.student-table td {
+    border: 1px solid #d8c2b2;
+    padding: 12px;
+    text-align: center;
+}
+
+
+/* TABLE HEADING */
+
+.student-table th {
+    background-color: #75452f;
+    color: white;
+}
+
+
+/* TABLE ROW */
+
+.student-table tr:nth-child(even) {
+    background-color: #f3e8df;
+}
+
+
+/* DELETE BUTTON */
+
+.delete-btn {
+    background-color: #a83232;
+    color: white;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+/* DELETE BUTTON HOVER */
+
+.delete-btn:hover {
+    background-color: #751f1f;
+}
+
+
+/* FILE SECTION */
+
+.file-section {
+    margin-top: 15px;
+}
+
+
+/* EXPORT BUTTON */
+
+.export-btn {
+    background-color: #75452f;
+    color: white;
+    padding: 11px 18px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+
+/* RESET BUTTON */
+
+.reset-btn {
+    background-color: #b34d3e;
+    color: white;
+    padding: 11px 18px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+
+/* BUTTON HOVER */
+
+.export-btn:hover,
+.reset-btn:hover {
+    opacity: 0.8;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 10px;
+    }
+
+    .container {
+        width: auto;
+        padding: 12px;
+    }
+
+    .summary-box {
+        flex-direction: column;
+    }
+
+    .student-table {
+        font-size: 12px;
+    }
+
+    .student-table th,
+    .student-table td {
+        padding: 6px;
+    }
+
+}
