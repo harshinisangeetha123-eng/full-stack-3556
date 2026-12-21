@@ -1,0 +1,129 @@
+
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Student Record Explorer</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1 class="main-heading">Student Record Explorer</h1>
+
+        <p class="sub-heading">
+            Manage Student Records
+        </p>
+
+
+        <h2 class="section-heading">Add Student Details</h2>
+
+        <form id="studentForm" class="student-form">
+
+            <input type="text" id="name"
+            class="input-box" placeholder="Enter Name" required>
+
+            <input type="text" id="subject"
+            class="input-box" placeholder="Enter Subject" required>
+
+            <input type="number" id="mark"
+            class="input-box" placeholder="Enter Mark"
+            min="0" max="100" required>
+
+            <button type="submit" class="add-btn">
+                Add Student
+            </button>
+
+        </form>
+
+
+        <h2 class="section-heading">Search Student</h2>
+
+        <input type="text" id="search"
+        class="input-box search-box"
+        placeholder="Search by Name or Subject">
+
+
+        <h2 class="section-heading">Student Summary</h2>
+
+        <div class="summary-box">
+
+            <div class="summary-card">
+
+                <h3>Total Students</h3>
+
+                <p id="count">0</p>
+
+            </div>
+
+            <div class="summary-card">
+
+                <h3>Average Mark</h3>
+
+                <p id="average">0</p>
+
+            </div>
+
+            <div class="summary-card">
+
+                <h3>Highest Mark</h3>
+
+                <p id="highest">0</p>
+
+            </div>
+
+        </div>
+
+
+        <h2 class="section-heading">Student Records</h2>
+
+        <table class="student-table">
+
+            <thead>
+
+                <tr>
+                    <th>ID</th>
+                    <th>Name</th>
+                    <th>Subject</th>
+                    <th>Mark</th>
+                    <th>Grade</th>
+                    <th>Action</th>
+                </tr>
+
+            </thead>
+
+            <tbody id="studentTable"></tbody>
+
+        </table>
+
+
+        <h2 class="section-heading">File Handling</h2>
+
+        <div class="file-section">
+
+            <button id="exportBtn" class="export-btn">
+                Export JSON
+            </button>
+
+            <input type="file" id="importFile"
+            class="input-box" accept=".json">
+
+            <button id="resetBtn" class="reset-btn">
+                Reset Data
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
